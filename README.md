@@ -1,13 +1,41 @@
 # Hunt-to-Town-Gameplay-Systems-Showcase
 
+Gameplay systems developed for a 2D metroidvania built in Unity.  
+I worked as the **sole programmer and technical lead**, designing and implementing all core systems over ~2 years of development.
+
 ## Overview
 
 This repository showcases the core gameplay systems developed for a 2D metroidvania project built in Unity.
 Although the project is no longer in active development, the main systems are fully implemented and demonstrate real production-level workflows.
 
+![Main menu](Media/Images/MainMenu.png)
 ---
 
-## Core Gameplay Systems
+## Core Systems
+
+### Player Movement
+
+* Responsive and modular movement system
+
+* Jump, double jump
+* Dash
+* Wall jump
+* Glide
+
+![Player movement: jump, double jump, dash, wall jump, glide](Media/Videos/MovementDemo.gif)
+
+---
+
+### Combat System
+
+* Directional basic attacks
+* Charged attack
+* Downward slam
+* Throwable objects
+
+![Player combat system demonstrating basic, charged, and slam attacks](Media/Videos/AttacksDemo.gif)
+
+---
 
 ### Enemy AI
 
@@ -21,55 +49,39 @@ Although the project is no longer in active development, the main systems are fu
 * Configurable per enemy type
 * Easily extensible with new states and components
 
-[GIF]
-
----
-
-### Player Movement
-
-* Responsive and modular movement system
-
-**Abilities:**
-
-* Jump, double jump
-* Dash
-* Wall jump
-* Glide
-
-[GIF]
-
----
-
-### Combat System
-
-* Directional basic attacks
-* Charged attack
-* Downward slam
-* Throwable objects
-
-[GIF]
+![Enemy AI components using FSM + ScriptableObjects. Modular behavior system.](Media/Images/Enemy1.png)
+![Enemy AI components using FSM + ScriptableObjects. Modular behavior system.](Media/Images/Enemy2.png)
 
 ---
 
 ## Supporting Systems
 
-These systems support the overall gameplay loop and progression:
-
 * Inventory system
+
+![Inventory system: picking up, moving, and managing items](Media/Videos/InventoryDemo.gif)
+
 * Dialogue system
+
+![Dialogue system with branching conversations and NPC interaction](Media/Videos/DialoguesDemo.gif)
+
 * Quest system
+
+![Quest system demo: collecting resources to complete objectives](Media/Videos/QuestsDemo.gif)
+
 * Save & Load system (multiple slots, JSON/Binary)
-* Upgradeable systems
+* Upgradeable buildings
 
 ---
 
 ## Tools & Workflow
 
-Custom Unity Editor tools were developed to improve productivity and iteration speed:
+Custom Unity Editor tools to improve iteration speed:
 
 * Prefab organization tools
 * Workflow automation for level design
 * Data-driven configuration using ScriptableObjects
+
+![Visual Prefab Browser: Categorized asset management and drag-and-drop workflow](Media/Videos/PrefabBrowser_video.gif)
 
 ---
 
@@ -85,14 +97,27 @@ Custom Unity Editor tools were developed to improve productivity and iteration s
 
 ## Notes
 
-This project was developed as an independent production and later discontinued.
+This project was developed as an independent production and later discontinued.  
+Despite this, all core systems are functional and demonstrate real-world development practices.
 
 ---
 
 ## Related Projects
 
-* Advanced Timer System
-* Modular AI Framework
-* Unity Editor Tools
+This project is supported by several reusable systems developed separately:
 
-(See GitHub profile for more details)
+- Modular AI Framework  
+  Reusable FSM-based AI system with ScriptableObjects and decoupled architecture  
+  https://github.com/tuusuario/Modular-AI-Framework  
+
+- Advanced Timer System  
+  Centralized timer system using callbacks, independent from Unity lifecycle  
+  https://github.com/tuusuario/Unity-advanced-timer-system  
+
+- Unity Editor Tools
+  Custom tools to improve workflow and productivity (Prefab Browser, etc.)  
+  https://github.com/tuusuario/Unity-Prefab-Browser  
+
+These systems were used during the development of this project and are also available as standalone repositories.
+
+---
