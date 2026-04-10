@@ -108,15 +108,15 @@ This project is supported by several reusable systems developed separately:
 
 - Modular AI Framework  
   Reusable FSM-based AI system with ScriptableObjects and decoupled architecture  
-  https://github.com/tuusuario/Modular-AI-Framework  
+  https://github.com/omAlbert/Modular-AI-Framework  
 
 - Advanced Timer System  
   Centralized timer system using callbacks, independent from Unity lifecycle  
-  https://github.com/tuusuario/Unity-advanced-timer-system  
+  https://github.com/omAlbert/Unity-advanced-timer-system  
 
 - Unity Editor Tools
   Custom tools to improve workflow and productivity (Prefab Browser, etc.)  
-  https://github.com/tuusuario/Unity-Prefab-Browser  
+  https://github.com/omAlbert/Unity-Prefab-Browser  
 
 These systems were used during the development of this project and are also available as standalone repositories.
 
